@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.jkiss.dbeaver.git.feature"
+      label="DBeaver Git support"
+      version="1.0.167.202605171705"
+      provider-name="DBeaver Corp">
+
+   <copyright>DBeaver Corp and others</copyright>
+
+   <requires>
+      <import feature="org.jkiss.dbeaver.ui.feature" version="0.0.0" match="greaterOrEqual"/>
+   </requires>
+
+   <includes id="org.eclipse.jgit" version="7.6.0.202603022253-r"/>
+   <includes id="org.eclipse.jgit.gpg.bc" version="7.6.0.202603022253-r"/>
+   <includes id="org.eclipse.jgit.http.apache" version="7.6.0.202603022253-r"/>
+   <includes id="org.eclipse.jgit.ssh.apache" version="7.6.0.202603022253-r"/>
+   <includes id="org.eclipse.egit" version="7.6.0.202603022253-r"/>
+
+   <!-- SSH Agent provider -->
+   <plugin id="org.apache.sshd.osgi" version="2.17.1"/>
+   <plugin id="org.apache.sshd.sftp" version="2.17.1"/>
+
+   <!-- DBeaver deps -->
+   <plugin id="org.jkiss.dbeaver.team.git.ui" version="1.0.167.202605171705"/>
+
+</feature>

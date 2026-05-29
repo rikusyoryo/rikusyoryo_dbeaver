@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+org.jkiss.dbeaver.core.confirm.exit=always
+sample.database.canceled=true
+tipOfTheDayInitializer.notFirstRun=true
+ui.auto.update.check.time=1780045991302
+ui.show.tip.of.the.day.on.startup=false

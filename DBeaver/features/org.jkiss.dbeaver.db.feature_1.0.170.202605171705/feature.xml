@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.jkiss.dbeaver.db.feature"
+      label="DBeaver Databases"
+      version="1.0.170.202605171705"
+      provider-name="DBeaver Corp">
+
+   <copyright>DBeaver Corp and others</copyright>
+
+   <plugin id="org.jkiss.dbeaver.ext.db2" version="2.1.264.202605171705"/>
+   <plugin id="org.jkiss.dbeaver.ext.mysql" version="2.1.264.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.mssql" version="1.0.273.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.oracle" version="2.1.264.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.postgresql" version="2.1.252.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.generic" version="2.3.265.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.athena" version="1.0.185.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.bigquery" version="1.0.185.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.clickhouse" version="1.0.184.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.cubrid" version="1.0.55.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.db2.zos" version="1.0.182.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.db2.i" version="1.0.167.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.databend" version="1.0.34.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.derby" version="1.1.264.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.dameng" version="1.0.63.202605171705"  />
+   <plugin id="org.jkiss.dbeaver.ext.duckdb" version="1.0.71.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.exasol" version="1.0.237.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.firebird" version="1.0.280.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.gbase8s" version="1.0.28.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.greenplum" version="1.0.180.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.h2" version="1.0.234.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.hana" version="1.2.157.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.hive" version="1.0.185.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.hsqldb" version="1.0.226.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.informix" version="1.0.270.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.iotdb" version="1.0.17.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.netezza" version="1.0.244.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.oceanbase" version="1.0.117.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.tidb" version="1.0.59.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.phoenix" version="1.0.248.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.snowflake" version="1.0.199.202605171705"/>
+   <plugin id="org.jkiss.dbeaver.ext.spanner" version="1.0.166.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.sqlite" version="1.0.228.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.teradata" version="1.0.247.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.trino" version="1.0.72.202605171705"  />
+   <plugin id="org.jkiss.dbeaver.ext.vertica" version="2.0.209.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.ocient" version="1.0.150.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.denodo" version="1.0.125.202605171705"  />
+   <plugin id="org.jkiss.dbeaver.ext.databricks" version="1.0.101.202605171705"  />
+   <plugin id="org.jkiss.dbeaver.ext.altibase" version="1.0.40.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.gaussdb" version="1.0.40.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.kingbase" version="1.0.24.202605171705" />
+   <plugin id="org.jkiss.dbeaver.ext.starrocks" version="1.0.0.202605171705" />
+
+   <plugin id="com.dbeaver.jdbc.api" version="2.7.0.202605171705"/>
+   <plugin id="com.dbeaver.jdbc.driver.libsql" version="1.0.7.202605171705"/>
+
+</feature>

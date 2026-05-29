@@ -1,0 +1,96 @@
+2026-05-29 16:51:26.653 - DBeaver 26.0.5.202605171705 is starting
+2026-05-29 16:51:26.654 - OS: Windows 11 10.0 (amd64)
+2026-05-29 16:51:26.654 - Java version: 21.0.10 by Eclipse Adoptium (64bit)
+2026-05-29 16:51:26.655 - Install path: 'C:\Program Files\DBeaver'
+2026-05-29 16:51:26.655 - Instance path: 'file:/C:/Users/user/AppData/Roaming/DBeaverData/workspace6/'
+2026-05-29 16:51:26.657 - Memory available 128Mb/1024Mb
+2026-05-29 16:51:26.662 - Initialize desktop platform...
+2026-05-29 16:51:27.248 - BounceCastle bundle found. Use JCE provider BC
+> Start Core File Systems [org.eclipse.core.filesystem 1.11.400.v20251107-0507]
+> Start Core Resource Management [org.eclipse.core.resources 3.23.200.v20251217-0810]
+Warning: NLS unused message: Team_Conflict_occured_for_ignored_resources_pattern in: org.eclipse.team.internal.core.messages
+> Start DBeaver UI Navigator [org.jkiss.dbeaver.ui.navigator 1.0.179.202605171705]
+> Start 小组支持核心 [org.eclipse.team.core 3.10.1000.v20260112-1030]
+> Start JFace [org.eclipse.jface.text 3.30.0.v20260203-0841]
+2026-05-29 16:51:27.702 - Initialize base platform...
+2026-05-29 16:51:27.709 - Platform initialized (1047ms)
+2026-05-29 16:51:27.715 - 	Create display
+2026-05-29 16:51:28.013 - 	Patch workbench configuration
+2026-05-29 16:51:28.139 - 	Starting instance server at http://localhost:58298
+2026-05-29 16:51:28.144 - Run workbench
+> Start Eclipse e4 工作台 SWT [org.eclipse.e4.ui.workbench.swt 0.18.0.v20260119-0835]
+> Start Eclipse Application Services [org.eclipse.e4.core.services 2.5.300.v20251112-1253]
+> Start Eclipse UI Application Services [org.eclipse.e4.ui.services 1.6.600.v20251023-1358]
+> Start Eclipse e4 Progress View [org.eclipse.e4.ui.progress 0.5.0.v20251217-1052]
+> Start Eclipse Bindings Support [org.eclipse.e4.ui.bindings 0.15.0.v20251216-1230]
+> Start Eclipse e4 core commands [org.eclipse.e4.core.commands 1.1.700.v20250916-0927]
+> Start EMF XML/XMI Persistence [org.eclipse.emf.ecore.xmi 2.40.0.v20251210-1145]
+> Start Eclipse CSS SWT Theme Support [org.eclipse.e4.ui.css.swt.theme 0.15.0.v20251216-1230]
+> Start Eclipse e4 工作台加载项 [org.eclipse.e4.ui.workbench.addons.swt 1.6.0.v20251216-1230]
+Warning: NLS unused message: WorkbenchPreference_reuseEditorsThreshold in: org.eclipse.ui.internal.messages
+Warning: NLS unused message: Workbench_missingPropertyMessage in: org.eclipse.ui.internal.messages
+> Start Eclipse e4 工作台 SWT 呈现器 [org.eclipse.e4.ui.workbench.renderers.swt 0.17.0.v20260131-0926]
+> Start Eclipse Dependency Injection Extensions [org.eclipse.e4.core.di.extensions 0.18.300.v20240413-1529]
+> Start DBeaver AI Model [org.jkiss.dbeaver.model.ai 2.0.22.202605171705]
+> Start DBeaver AI UI [org.jkiss.dbeaver.ui.ai 1.0.81.202605171705]
+> Start Eclipse CSS SWT Support [org.eclipse.e4.ui.css.swt 0.16.0.v20251216-1230]
+Warning: NLS unused message: UriHandlerPreferencePage_Warning_OtherApp in: org.eclipse.ui.internal.ide.messages
+> Start Internet Connection Management [org.eclipse.core.net 1.5.800.v20250613-1119]
+> Start Equinox Java Authentication and Authorization Service (JAAS) [org.eclipse.equinox.security 1.4.700.v20250622-1644]
+> Start 因特网连接管理 UI [org.eclipse.ui.net 1.6.0.v20251219-1227]
+> Start GEF Classic Draw2d [org.eclipse.draw2d 3.22.0.202602231721]
+> Start GEF Classic GEF (MVC) [org.eclipse.gef 3.25.0.202602162234]
+> Start Eclipse SDK Themes [org.eclipse.ui.themes 1.2.2900.v20250806-1940]
+2026-05-29 16:51:29.820 - Configure workbench window
+> Start 缺省文本编辑器 [org.eclipse.ui.editors 3.21.0.v20260218-1452]
+> Start 文本编辑器框架 [org.eclipse.ui.workbench.texteditor 3.20.0.v20260127-1637]
+> Start DBeaver SQL Model [org.jkiss.dbeaver.model.sql 1.0.169.202605171705]
+2026-05-29 16:51:29.983 - Total database drivers: 130 (130)
+> Start 帮助系统核心 [org.eclipse.help 3.11.0.v20251227-1159]
+2026-05-29 16:51:30.052 - Create actions
+2026-05-29 16:51:32.217 - Initialize workbench window
+2026-05-29 16:51:32.235 - Finish initialization
+> Start DBeaver UI Editors - Data [org.jkiss.dbeaver.ui.editors.data 1.0.179.202605171705]
+> Start DBeaver UI Editors - SQL [org.jkiss.dbeaver.ui.editors.sql 1.0.179.202605171705]
+> Start DBeaver Dashboard UI [org.jkiss.dbeaver.ui.dashboard 1.0.176.202605171705]
+> Start DBeaver ERD UI [org.jkiss.dbeaver.ui.editors.erd 3.1.20.202605171705]
+> Start DBeaver ERD Model [org.jkiss.dbeaver.model.erd 1.1.20.202605171705]
+> Start DBeaver Sample Database [org.jkiss.dbeaver.ui.config.sample 1.0.216.202605171705]
+2026-05-29 16:51:39.588 - Open [https://dbeaver.io/product/version.xml]
+> Start Equinox Provisioning Engine [org.eclipse.equinox.p2.engine 2.11.0.v20251111-1028]
+> Start Equinox Provisioning Core [org.eclipse.equinox.p2.core 2.13.300.v20260108-1444]
+> Start Equinox Provisioning Metadata [org.eclipse.equinox.p2.metadata 2.9.600.v20251108-0408]
+> Start Equinox Provisioning Platform Update Support [org.eclipse.equinox.p2.ui.sdk 1.4.0.v20260108-1519]
+> Start Equinox Provisioning Operations API [org.eclipse.equinox.p2.operations 2.7.700.v20250720-1530]
+> Start Equinox Provisioning UI Support [org.eclipse.equinox.p2.ui 2.9.0.v20260111-1642]
+> Start Equinox Provisioning Metadata Repository [org.eclipse.equinox.p2.metadata.repository 1.5.700.v20250720-0955]
+> Start Equinox Provisioning Repository [org.eclipse.equinox.p2.repository 2.9.600.v20251118-0500]
+> Start Equinox Provisioning Director [org.eclipse.equinox.p2.director 2.6.800.v20250714-1236]
+> Start Equinox Provisioning ECF based Transport [org.eclipse.equinox.p2.transport.ecf 1.4.600.v20251124-1504]
+> Start ECF Filetransfer API [org.eclipse.ecf.filetransfer 5.1.103.v20230705-0614]
+> Start ECF Core API [org.eclipse.ecf 3.13.0.v20250304-2338]
+> Start ECF Java HttpClient Filetransfer Provider [org.eclipse.ecf.provider.filetransfer.httpclientjava 2.1.1.v20250818-1641]
+> Start ECF Filetransfer Provider [org.eclipse.ecf.provider.filetransfer 3.3.100.v20250115-0406]
+> Start Equinox Concurrent API [org.eclipse.equinox.concurrent 1.3.400.v20250715-0436]
+> Start ECF Identity Core API [org.eclipse.ecf.identity 3.10.0.v20240812-1535]
+> Start Equinox Provisioning Garbage Collector [org.eclipse.equinox.p2.garbagecollector 1.3.700.v20250715-0459]
+> Start Equinox Provisioning Artifact Repository Support [org.eclipse.equinox.p2.artifact.repository 1.5.800.v20250620-1926]
+> Start Equinox Provisioning Extension Location Repository Support [org.eclipse.equinox.p2.extensionlocation 1.5.700.v20250720-1526]
+> Start Equinox Provisioning Legacy Update Site Support [org.eclipse.equinox.p2.updatesite 1.3.800.v20250606-0550]
+> Start Equinox Provisioning Publisher Infrastructure [org.eclipse.equinox.p2.publisher 1.9.600.v20250720-0951]
+> Start Equinox Provisioning Native Touchpoint [org.eclipse.equinox.p2.touchpoint.natives 1.5.800.v20251111-0726]
+> Start Equinox Provisioning Eclipse Touchpoint [org.eclipse.equinox.p2.touchpoint.eclipse 2.4.600.v20250722-0413]
+> Start Simple Configurator Manipulator [org.eclipse.equinox.simpleconfigurator.manipulator 2.3.600.v20250729-0655]
+> Start Equinox Provisioning Directory Watcher [org.eclipse.equinox.p2.directorywatcher 1.4.800.v20250922-0444]
+> Start Equinox Provisioning Publisher for Eclipse [org.eclipse.equinox.p2.publisher.eclipse 1.6.700.v20251107-1554]
+> Start Equinox Security Default UI [org.eclipse.equinox.security.ui 1.4.700.v20251111-0659]
+> Start 小组支持 UI [org.eclipse.team.ui 3.12.0.v20260104-0919]
+> Start 核心比较支持 [org.eclipse.compare.core 3.8.800.v20250718-1505]
+> Start 比较支持 [org.eclipse.compare 3.12.0.v20260209-1220]
+2026-05-29 17:09:38.351 - Dispose navigator model
+2026-05-29 17:09:38.406 - DBeaver is stopping
+2026-05-29 17:09:38.408 - Stop instance server
+2026-05-29 17:09:38.410 - Instance server has been stopped
+2026-05-29 17:09:38.419 - DBeaver shutdown completed
+2026-05-29 17:09:38.476 - Shutdown desktop platform...
+2026-05-29 17:09:38.557 - Platform shutdown completed (78ms)
